@@ -36,6 +36,12 @@ Then install with Ubuntu:
 sudo apt-get install --yes nodejs
 ```
 
+If you get `node: command not found` chances are likely you need to link your binary:
+
+```text
+sudo ln -s /usr/bin/nodejs /usr/bin/node
+```
+
 Setup with Debian (as root):
 
 ```text
