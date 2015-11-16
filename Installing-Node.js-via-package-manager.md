@@ -27,7 +27,7 @@ Node.js is available from the [NodeSource](https://nodesource.com) Debian and Ub
 Setup with Ubuntu:
 
 ```text
-curl --silent --location https://deb.nodesource.com/setup_0.12 | sudo bash -
+curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
 ```
 
 Then install with Ubuntu:
@@ -46,7 +46,7 @@ Setup with Debian (as root):
 
 ```text
 apt-get install curl
-curl --silent --location https://deb.nodesource.com/setup_0.12 | bash -
+curl -sL https://deb.nodesource.com/setup_5.x | bash -
 ```
 
 Then install with Debian (as root):
