@@ -24,7 +24,7 @@ Also including: **Linux Mint**, **Linux Mint Debian Edition (LMDE)**, **elementa
 
 Node.js is available from the [NodeSource](https://nodesource.com) Debian and Ubuntu binary distributions repository (formerly [Chris Lea's](https://github.com/chrislea) Launchpad PPA). Support for this repository, along with its scripts, can be found on GitHub at [nodesource/distributions](https://github.com/nodesource/distributions).
 
-Setup with Ubuntu:
+### Setup with Ubuntu
 
 ```text
 curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
@@ -42,7 +42,7 @@ If you get `node: command not found` chances are likely you need to link your bi
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-Setup with Debian (as root):
+### Setup with Debian (as root)
 
 ```text
 apt-get install curl
