@@ -855,6 +855,8 @@ h2. UTC+1 (+2)
 ** "GitHub":https://github.com/patriksimek, "Website":https://patriksimek.cz, "Twitter":https://twitter.com/patriksimek
 * Matej Nemček (wao), Bratislava, Slovakia
 ** "Github":https://github.com/yangwao, "Twitter":https://twitter.com/yangwao
+* Oliver Bleckmann, Wuppertal, Germany
+** "GitHub":https://github.com/HansHammel, "Website":http://www.specialsolutions.de
 
 h2. UTC+2 (+3)
 
