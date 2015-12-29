@@ -888,6 +888,8 @@ h2. UTC+2 (+3)
 ** "GitHub":http://github.com/bugariu-catalin, "Website":http://bugariu-catalin.com, "Twitter":http://twitter.com/bugariu_catalin
 * Peteris Krumins (pkrumins), Latvia
 ** "GitHub":http://github.com/pkrumins, "Blog":http://www.catonmat.net, "Twitter":http://twitter.com/pkrumins
+* Andres Tuul (andrest), Estonia
+** "GitHub":http://github.com/andrest, "Twitter":http://twitter.com/andrestuul
 * Andris Reinman (andris9), Estonia
 ** "GitHub":http://github.com/andris9, "Blog":http://www.andrisreinman.com, "Twitter":http://twitter.com/andris9
 * Mihkel Sokk (msokk), Estonia
