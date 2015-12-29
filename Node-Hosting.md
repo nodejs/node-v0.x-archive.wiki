@@ -10,7 +10,6 @@ Name | Node Version | Web Sockets | IP/Hostname | IRC | Repository | Free Plan |
 [Azure](http://azure.microsoft.com/en-us/develop/nodejs/) | 0.6+ |Yes | Yes || [Azure-Sdk-for-Node](https://github.com/Azure/azure-sdk-for-node) |3 month free trial 10 free web sites forever | Yes ||
 [Baidu App Engine](http://developer.baidu.com/cloud/rt) | 0.10.21 | Yes (with Port Service enabled) | Yes | | 
 [Clever Cloud](http://www.clever-cloud.com/) | version you need | Yes | Yes, custom domains in paid plan only | [#clevercloud on irc.freenode.net](irc://irc.freenode.net:6667/clevercloud) | [Clever Cloud on github](https://github.com/clevercloud) | No, just a free trial | Yes – pay as you go model | General Availability, launch of [nodejs-cloud](http://nodejs-cloud.com)
-[MangoRaft](http://mangoraft.ca/) | 0.2.x - 0.12.x | Yes | Yes | | https://github.com/MangoRaft | Yes - Up to 5 projects | Yes | In Closed Alpha
 [Cloud Foundry](http://www.cloudfoundry.com) | 0.4.12, 0.6.8, 0.8.2 | No | No | | [cloudfoundry](https://github.com/cloudfoundry) | Yes - Only during beta. | | Beta, accepting signups
 [Cloudnode](http://cloudno.de) | 0.4.12, 0.6.17, 0.8.25 | Yes | Yes | | | Yes - Up to 3 VMs, 25 MB CouchDB space, 250,000 requests/month. | | Beta (accepting signups) - powered by Nodester 
 [DotCloud](http://www.dotcloud.com) | 0.4.10 | Yes | Paid plan | #dotcloud | [dotcloud](https://github.com/dotcloud) |  | Pro - $99/month, 4 services. Enterprise - Unlimited services. | 
@@ -22,7 +21,6 @@ Name | Node Version | Web Sockets | IP/Hostname | IRC | Repository | Free Plan |
 [Modulus](http://modulus.io) | 0.2.x - 0.11.x | Yes | Yes | #modulus | [OnModulus](https://github.com/onmodulus) | $15 free credits | $0.02/hour per instance | Live on AWS
 [Nodejitsu](http://nodejitsu.com) | 0.4.12, 0.6.x, 0.8.x, 0.10.x | Yes | Yes | #nodejitsu | [nodejitsu](http://github.com/nodejitsu) | 30 days sandbox | Yes | now with Joyent
 [JSApp.US](http://jsapp.us) | | | No | | [node-host](https://github.com/matthewfl/node-host) | | | Open signup, web editing/npm command
-[NAE(CN)](http://cnodejs.net) | 0.6.2 | Yes | Just allow *.cnodejs.net or custom domain | | | Yes - You can create 10 apps. And you can request a MongoDB for every app. | | Open (with invite)
 [OpenShift](https://openshift.redhat.com/) | 0.6.20 [or any other](https://openshift.redhat.com/community/blogs/any-version-of-nodejs-you-want-in-the-cloud-openshift-does-it-paas-style)| Yes (preview) | Yes | #openshift | [openshift](https://github.com/openshift) | Yes | | Open
 [Pogoapp](http://pogoapp.com) | 0.6.x, 0.8.x, 0.10.x | Yes | Yes | #pogoapp | [pogoapp](http://github.com/pogoapp) | Yes - Trial | Paid Beta | Private Beta
 [RoseHosting](http://www.rosehosting.com) | 0.6+ | Yes | Yes | | | | Yes - Fully Managed VPS Hosting Plans - 24×7 EPIC Support ||
