@@ -1,7 +1,5 @@
 ## Companies:
 
-If you're considering adding your company to this list, you should also submit a logo and quote for the http://nodejs.org/industry/ page.  See https://github.com/joyent/node-in-the-industry.  Thanks.
-
 Company|Link|Notes
 -------|----|-----
 &yet (andyet)|<a href="http://andyet.net" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;andyet.net</a>|We make web software for human people.
