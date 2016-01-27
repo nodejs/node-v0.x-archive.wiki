@@ -298,7 +298,7 @@ Yupana|<a href="http://yupana.com/" target="_blank"><img src='http://upload.wiki
 Zumba Fitness|<a href="http://www.zumba.com" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;www.zumba.com</a>|Uses gruntjs to run several pre-commit tasks, and frisbyjs for testing their APIs
 Zendesk|<a href="http://radar.zendesk.com/" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;radar.zendesk.com</a>|Zendesk uses node.js to power real time updates to web and applications, making our applications feel more responsive.
 Sourcey|<a href="http://sourcey.com" target="_blank"><img src='http://upload.wikimedia.org/wikipedia/commons/thumb/2/25/External.svg/600px-External.svg.png' width='12px' height='12px'/>&nbsp;sourcey.com</a>|Node.js is used in a number of our open source projects including Symple and LibSourcey.
-
+Navaak|<a href="http://navaak.com/" target="_blank"><img src='http://navaak.com/landing-page/img/brand/logo-type.png' width='166px'/>&nbsp;navaak.com</a>|Uses node.js and Angular. Navaak is an online music streaming service. The main idea is coming from gathering Iranian music and make the chance of listening to them anywhere, anytime. Each person may create an account with lot's of features available and many others yet to come.
 
 
 ## Projects on GitHub
