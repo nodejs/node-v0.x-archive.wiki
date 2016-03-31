@@ -80,8 +80,9 @@ apt-get install --yes build-essential
 
 **Supported Debian versions:**
 
-* **Debian 7 / stable** (wheezy)
-* **Debian testing** (jessie)
+* **Debian 7 / oldstable** (wheezy)
+* **Debian 8 / stable** (jessie)
+* **Debian testing** (strecth)
 * **Debian unstable** (sid)
 
 A Node.js package is also available in the [official repo](http://packages.debian.org/search?searchon=names&keywords=nodejs) for Debian Sid (unstable), Jessie (testing) and Wheezy (wheezy-backports) as "nodejs". It only installs a `nodejs` binary, so you might want to `ln -s /usr/bin/nodejs /usr/bin/node` for many things to work. See https://github.com/Medium/phantomjs/issues/157 for a sample problem.
