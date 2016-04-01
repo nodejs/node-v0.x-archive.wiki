@@ -1,1 +1,1 @@
-# **Moved to [[Installation#building-on-cygwin]]**
+# Moved to [nodejs/node/wiki](https://github.com/nodejs/node/wiki)
