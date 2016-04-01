@@ -1,1 +1,1 @@
-This page can now be found at https://nodejs.org/about/organization/
+# Moved to [nodejs/node/wiki](https://github.com/nodejs/node/wiki)
