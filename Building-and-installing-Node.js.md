@@ -1,1 +1,1 @@
-# **Moved to [[Installing/Building Node.js|Installation]]**
+# Moved to [nodejs/node/wiki](https://github.com/nodejs/node/wiki)
