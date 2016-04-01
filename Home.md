@@ -1,1 +1,1 @@
-# Moved to https://github.com/nodejs/node/wiki
+# Moved to [nodejs/node/wiki](https://github.com/nodejs/node/wiki)
