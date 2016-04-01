@@ -1,1 +1,1 @@
-console.log("Hello World");
+# Moved to [nodejs/node/wiki](https://github.com/nodejs/node/wiki)
