@@ -68,7 +68,7 @@ VPS providers, which often require you to set everything up yourself, including 
 * [ServerGrove](http://servergrove.com) [also has MongoDB hosting]
 * [VPS.Net](https://www.vps.net/vps-signup)
 * [W2Servers](http://w2servers.com)
-* [Webbynode](http://www.webbynode.com) - [setup guide](http://blog.dtrejo.com/nodejs-for-server-newbs) - [deployment guide](http://guides.webbynode.com/articles/rapidapps/nodejs.html) - [screencast](http://vimeo.com/15406437)
+* [Webbynode](http://www.webbynode.com) - [setup guide](http://blog.dtrejo.com/nodejs-for-server-newbs) - [deployment guide](http://guides.webbynode.com/articles/rapidapps/nodejs.html) - [screencast](http://vimeo.com/15406437) - Servers shutdown 3/31/2016
 * [WebFaction](http://webfaction.com) - [setup guide](http://davestevens.us/articles/setting-up-nodejs-on-webfaction-revised)
 * [Wirehive](http://www.wirehive.net/hosting/managed-hosting)
 * [Xentos VPS Germany](http://www.xentos.de/)
