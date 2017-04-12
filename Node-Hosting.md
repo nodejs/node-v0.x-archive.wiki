@@ -30,7 +30,7 @@ Name | Node Version | Web Sockets | IP/Hostname | IRC | Repository | Free Plan |
 
 Empty cells mean we weren't sure what to put there. 
 
-##Self-Managed Preconfigured
+## Self-Managed Preconfigured
 
 "Node Appliance" solution where Node and NPM are already set up for you, and deploys are typically done via git push or similar method. You will have complete control over and responsibility for your servers, but everything will be set up for you.
 
