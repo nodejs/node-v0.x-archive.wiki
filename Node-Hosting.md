@@ -47,7 +47,7 @@ VPS providers, which often require you to set everything up yourself, including 
 * [A2 Hosting](http://www.a2hosting.com/web-development/nodejs-hosting)
 * [Amazon EC2](http://aws.amazon.com/ec2)
 * [BuyVM](http://www.buyvm.net)
-* [Digital Ocean](https://www.digitalocean.com/) - $5/mo. SSD VPS, New York and Amsterdam
+* [DigitalOcean Node JS One-Click](https://www.digitalocean.com/products/one-click-apps/node-js/) - $5/mo SSD Cloud Server with NodeJS and NPM pre-installed, regions: NYC, SFO, Toronto, Amsterdam, London, Bangalore, Singapore, Frankfurt
 * [DreamHostVPS](http://www.dreamhost.com/hosting/vps/) - Need a total reconfiguration of virtual machines
 * [exoscale](https://exoscale.ch)
 * [Gandi](http://en.gandi.net/hosting)
